@@ -1,4 +1,5 @@
 streamlit>=1.40
+tensorflow>=2.20
 scikit-learn==1.7.2
 numpy
 pandas
